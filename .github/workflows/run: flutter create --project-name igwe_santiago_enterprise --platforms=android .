@@ -1,0 +1,1 @@
+run: flutter create --project-name igwe_santiago_enterprise --platforms=android .
